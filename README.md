@@ -3,6 +3,7 @@
 A full-stack resume studio portfolio demo built with React, Vite, Node.js, Express and MongoDB.
 
 ## Features
+- Studio 2.0: guided collapsible content sections, section completion progress, real template thumbnails, sticky document preview, and mobile editor/preview switch.
 - Live resume editor and preview with five single-column templates: Classic, Modern, Minimal, Executive and Editorial.
 - Print / Save as PDF through the browser, with A4 print styles and selectable text.
 - Multiple saved resumes per account; JWT authentication, bcrypt password hashing and owner-scoped database queries.
